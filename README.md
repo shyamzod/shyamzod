@@ -23,6 +23,38 @@
 
 ---
 
+## 🎯 Recruiter Snapshot
+
+<div align="center">
+
+[![Public Repos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FYOUR_USERNAME&query=%24.public_repos&label=Public%20Repositories&logo=github&style=for-the-badge&color=7aa2f7&labelColor=1a1b27)](https://github.com/YOUR_USERNAME?tab=repositories)
+[![Followers](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FYOUR_USERNAME&query=%24.followers&label=Followers&logo=github&style=for-the-badge&color=bb9af7&labelColor=1a1b27)](https://github.com/YOUR_USERNAME?tab=followers)
+[![Member Since](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FYOUR_USERNAME&query=%24.created_at&label=On%20GitHub%20Since&logo=github&style=for-the-badge&color=9ece6a&labelColor=1a1b27)](https://github.com/YOUR_USERNAME)
+
+| 💼 Role | 🧰 Core Skills | 🌍 Location | 📬 Availability |
+|:---:|:---:|:---:|:---:|
+| Software Engineer | .NET · Azure · Kubernetes · Docker | Hyderabad, India | Open to opportunities |
+
+<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github&custom_title=Contributions%20%26%20Impact" height="180" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=YOUR_USERNAME&theme=tokyonight" height="180" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YOUR_USERNAME&theme=tokyonight" height="180" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=YOUR_USERNAME&theme=tokyonight" height="180" />
+
+### 📈 Contribution Activity (last 90 days)
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Graph" width="100%" />
+
+### 🧮 Full Metrics Report
+
+<img src="./github-metrics.svg" alt="GitHub metrics" width="100%" />
+
+<sub>Live numbers pulled from the GitHub API and refreshed automatically.</sub>
+
+</div>
+
+---
+
 ## 👨‍💻 About Me
 
 ```yaml
@@ -101,13 +133,18 @@ fun_fact: "I automate things I'll only do twice."
 
 ---
 
-## ⭐ Featured Projects
+## ⭐ Featured Repositories
 
-| Project | Description | Stack |
-|---|---|---|
-| 🔹 **[Project One](https://github.com/YOUR_USERNAME/project-one)** | One-line impact statement | `.NET` `Azure` `Docker` |
-| 🔹 **[Project Two](https://github.com/YOUR_USERNAME/project-two)** | One-line impact statement | `React` `TypeScript` |
-| 🔹 **[Project Three](https://github.com/YOUR_USERNAME/project-three)** | One-line impact statement | `Python` `Kubernetes` |
+<div align="center">
+
+<a href="https://github.com/YOUR_USERNAME/REPO_ONE"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=REPO_ONE&theme=tokyonight&hide_border=true&show_owner=true" /></a>
+<a href="https://github.com/YOUR_USERNAME/REPO_TWO"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=REPO_TWO&theme=tokyonight&hide_border=true&show_owner=true" /></a>
+<a href="https://github.com/YOUR_USERNAME/REPO_THREE"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=REPO_THREE&theme=tokyonight&hide_border=true&show_owner=true" /></a>
+<a href="https://github.com/YOUR_USERNAME/REPO_FOUR"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=REPO_FOUR&theme=tokyonight&hide_border=true&show_owner=true" /></a>
+
+</div>
+
+> Replace `REPO_ONE` to `REPO_FOUR` with your best repositories (the ones with a clear README, tests and CI).
 
 ---
 
