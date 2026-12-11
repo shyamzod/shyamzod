@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Shyam Zod</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&center=true&vCenter=true&width=600&lines=Staff+Software+Engineer;Cloud+%7C+Backend+%7C+DevOps;Always+building+something+new" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&center=true&vCenter=true&width=600&lines=Software+Engineer;Cloud+%7C+Backend+%7C+DevOps;Always+building+something+new" />
 </p>
 
 ### 🛠️ Tech Stack
